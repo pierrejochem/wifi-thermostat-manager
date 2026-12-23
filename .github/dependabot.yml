@@ -39,3 +39,10 @@ updates:
       interval: monthly
     commit-message:
       prefix: "deps-dev"
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "ci"
