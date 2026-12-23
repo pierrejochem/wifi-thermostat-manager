@@ -32,3 +32,10 @@ updates:
         update-types:
           - minor
           - patch
+
+  - package-ecosystem: docker-compose
+    directory: "/dev"
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "deps-dev"
